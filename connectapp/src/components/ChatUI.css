@@ -1,0 +1,173 @@
+/* MAIN CONTAINER */
+.chat-container {
+  height: 100vh;
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #f8f9fb;
+  position: relative;
+}
+
+/* HEADER */
+.chat-header {
+  background: #14254a;
+  color: white;
+  font-size: 22px;
+  padding: 18px 20px;
+  font-weight: 600;
+}
+
+/* CHAT BODY */
+.chat-body {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  padding-bottom: 120px; /* space for input bar */
+}
+
+/* MESSAGE BUBBLES */
+.bubble {
+  max-width: 80vw; /* Responsively adjust to viewport width */
+  min-width: 80px;
+  padding: 12px 18px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  font-size: 17px;
+}
+
+.other {
+  background: #e8e8e8;
+  color: #1f2a41;
+  margin-right: auto;
+}
+
+.me {
+  background: #2f6bff;
+  color: white;
+  margin-left: auto;
+}
+
+/* INPUT AREA — FIXED BOTTOM */
+.chat-input-area {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 700px;
+  padding: 14px 14px;
+  background: #f8f9fb;
+  display: flex;
+  gap: 12px;
+  box-sizing: border-box;
+}
+
+/* ACTUAL INPUT BOX */
+.input-box {
+  background: white;
+  border-radius: 30px;
+  padding: 10px 16px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #6a6a6a;
+}
+
+/* ATTACH ICON */
+.attach-icon {
+  font-size: 22px;
+  color: #6a6a6a;
+  cursor: pointer;
+}
+
+/* SEND BUTTON */
+.send-btn {
+  background: #e4e6ec;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  /* dynamic size for all screens */
+  width: clamp(42px, 5vw, 54px);
+  height: clamp(42px, 5vw, 54px);
+}
+
+.send-arrow {
+  color: rgb(17, 4, 4);
+  font-size: clamp(18px, 2.5vw, 24px);
+  margin-left: 2px;
+}
+
+/* RESPONSIVE TUNING */
+@media (max-width: 600px) {
+  .chat-header {
+    font-size: 19px;
+    padding: 14px 14px;
+  }
+
+  .bubble {
+    font-size: 15px;
+    max-width: 85%;
+  }
+
+  .input-box input {
+    font-size: 15px;
+  }
+ 
+}
+.waiting-screen {
+  text-align: center;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 6px solid #ddd;
+  border-top-color: #3498db;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.waiting-text {
+  font-size: 1.2rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.waiting-cancel-btn {
+  background: #ff4d4d;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.waiting-cancel-btn:hover {
+  background: #e60000;
+}

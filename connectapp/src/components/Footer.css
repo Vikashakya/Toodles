@@ -1,0 +1,7 @@
+.footer {
+  background-color: #f2dede;  /* dark background */
+  color: #1f2122;             /* light text */
+  font-size: 0.9rem;
+  position: relative;          /* keeps it at the bottom of content */
+  width: 100%;
+}

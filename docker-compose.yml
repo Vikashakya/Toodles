@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: ./connect
+    image: connect
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./logs/backend:/app/logs   # Backend logs
+
+  frontend:
+    build: ./connectapp
+    image: connectapp
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    volumes:
+      - ./logs/nginx:/var/log/nginx  # Nginx logs

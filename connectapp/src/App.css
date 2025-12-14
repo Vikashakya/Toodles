@@ -1,0 +1,102 @@
+body {
+  background: linear-gradient(135deg, #f1f0f4, #b5bbc3);
+  min-height: 100vh;
+  margin: 0;
+  color: #f0bebe;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.home-page h2 {
+  color: white;
+  font-weight: bold;
+  
+}
+
+.chat-card {
+  background: white;
+  border-radius: 16px;
+ min-height: 400px;
+  
+}
+
+
+button {
+  border-radius: 30px !important;
+}
+
+
+
+.navbar-brand {
+  font-size: 1.5rem;
+  color: #3a3a3a !important;
+}
+.chat-card-img {
+  width: 100%;     
+  height: 200px;    
+  object-fit: cover;
+  border-radius: 0.25rem 0.25rem 0 0; 
+}
+.faq .accordion-button {
+  color: #7c742d;
+  font-size: 1.3rem;               
+  font-weight: 700;                 
+  font-family: 'Arial', sans-serif;  
+  background-color: #f8f9fa;       
+  border-radius: 8px; 
+}
+.faq .accordion-body {
+  color: #585856;
+  font-size: 1rem;               
+  font-weight: 700;                 
+  font-family: 'Arial', sans-serif;  
+  background-color: #f8f9fa;       
+  border-radius: 8px; 
+}
+/* This pushes footer to bottom */
+.page-content {
+  flex: 1;
+}
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* full screen height */
+}
+.chat-input-area{
+  position: relative;
+}
+.chat-container{
+  position: relative;
+  
+  max-height: 78vh;
+}
+
+
+
+
+.content-padding p  {
+  color: black;
+}
+
+
+.content-padding section  {
+  color: black;
+}
+.content-padding h2  {
+  color: black;
+}
+.content-text p  {
+  color: black;
+}
+
+
+.content-text section  {
+  color: black;
+}
+.content-text h2  {
+  color: black;
+}
+
+
+
+
+
